@@ -170,5 +170,12 @@ body{
    background: linear-gradient(to right, yellow, blue, red); 
    -webkit-background-clip: text;
    -webkit-text-fill-color: transparent;
+   font-size: 90px;
+}
+.yohana-2{
+     background: linear-gradient(to right, yellow, blue, red); 
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   font-size: 90px;
 }
 
