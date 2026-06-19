@@ -166,3 +166,9 @@ body{
     }
 }
 
+.yohana{
+   background: linear-gradient(to right, yellow, blue, red); 
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+
