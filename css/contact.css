@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  Verdana, sans-serif;
+}
+
+#form-container{
+    justify-content: center;
+    display: flex;
+}
+#boxes-container{
+    background: #ffba37;
+    margin-top: 1%;
+    width: 90%;
+    max-width: 500px;
+}
+#top-section-container{
+    justify-content: center;
+    display: flex;
+    margin: 3px;
+    gap: 15px;
+}
+#box-1{
+    flex: 1;
+    background: yellow;
+    padding: 1px;
+}
+#box-2{
+    flex: 1;
+   background: green;
+    padding: 1px;
+}
+#a-container{
+    background: red;
+    padding: 1px;
+    width: 100%;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.input-container{
+    margin: 15px;
+}
+input{
+    border: 1px solid darkgray;
+    border-radius: 10px;
+    color: darkgray;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+     box-sizing: border-box;
+}
+
+::placeholder{
+    color: darkgray;
+}
+#below-section-container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#box-3{
+    flex: 1;
+    background: #0855f3;
+    padding: 3px;
+    
+}
+#b-container{
+    background: white;
+    padding: 18px;
+    width: 100%; 
+    border-radius: 10px;
+
+}
+#b-container{
+    width: 100%;
+    box-sizing: border-box;
+
+#box-3{
+    background: #0855f3;
+    padding: 3px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#b-container{
+    background: white;
+    padding: 18px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+#below-section-container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+}
+
+
+#message-container, #button-container{
+    margin-bottom: 30px;
+}
+textarea{
+    width: 100%;
+    border-radius: 10px;
+    height: 150px;
+    outline: none;
+    resize: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+#button-container{
+    display: flex;
+    justify-content: center;
+}
+#button-container10{
+    background: blue;
+    width: 80px;
+    height: 30px;
+    border-radius: 10px;
+    color: aliceblue;
+    font-size: 15px;
+    border: none;
+}
+
+
+
+@media (max-width: 1200px){
+    #boxes-container{
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px){
+    #top-section-container{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #box-1,
+    #box-2,
+    #box-3{
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px){
+    .input-container{
+        margin: 10px;
+    }
+
+    input,
+    textarea{
+        font-size: 14px;
+    }
+
+    #b-container{
+        padding: 12px;
+    }
+}
+
+@media (max-width: 340px){
+    .input-container{
+        margin: 5px;
+    }
+
+    input,
+    textarea{
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    #b-container{
+        padding: 8px;
+    }
+}
