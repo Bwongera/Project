@@ -280,3 +280,15 @@ header {
         width: 90%;
     }
 }
+#moore-1:hover{
+    background-color: rgb(161, 96, 158);
+    cursor: pointer;
+}
+#moore-2:hover{
+    background-color: rgb(161, 96, 158);
+    cursor: pointer;
+}
+#moore-3:hover{
+    background-color: rgb(161, 96, 158);
+    cursor: pointer;
+}

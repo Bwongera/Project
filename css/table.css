@@ -176,6 +176,28 @@ body{
      background: linear-gradient(to right, yellow, blue, red); 
    -webkit-background-clip: text;
    -webkit-text-fill-color: transparent;
-   font-size: 90px;
+   font-size: 60px;
+}
+
+
+
+.yohana-2{
+    padding: 20px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20%;
+    right: 40px;
+    box-shadow: 0 10px 30px black;
+    animation: infinite;
+    animation-name: sclore;
+    animation-duration: 5s;
+}
+@keyframes sclore{
+    0%{
+        transform: translateY(100%);
+        }
+        100%{
+            transform: translateY(0%);
+        }
 }
 
