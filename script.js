@@ -37,11 +37,9 @@ button.addEventListener("click", function () {
 
     if (name === "") {
         result.textContent = "Please enter your name.";
-        result.style.color = "red";
         return;
     }
 
-    result.style.color = "green";
     result.textContent = `Hello, ${name}!`;
 
 });
