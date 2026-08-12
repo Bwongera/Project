@@ -1,0 +1,78 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 600px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#left {
+    width: 50%;
+    background-color: #ffd5d5;
+    padding: 20px;
+    border-radius: 10px 0 0 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#right {
+    width: 50%;
+    background-color: #d9d9d9;
+    padding: 20px;
+    border-radius: 0 10px 10px 0;
+}
+
+#left h1 {
+    font-size: 20px;
+}
+
+#left img {
+    width: 200px;
+    max-width: 100%;
+}
+
+#right input {
+    width: 100%;
+    margin-bottom: 10px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+#right button {
+    width: 100%;
+    padding: 8px;
+    background: linear-gradient(to right, #fff, #ffd5d5);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+

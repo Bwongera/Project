@@ -1,4 +1,4 @@
- /* me
+/*  
 
 body{
     display:flex;
@@ -48,8 +48,7 @@ button:hover{
 
 
 
-/* 
-*{
+* {
     margin:0;
     padding:0;
     box-sizing:border-box;
@@ -98,10 +97,10 @@ button{
 button:hover{
     background:#0056b3;
 }
-
+ 
 #result{
     margin-top:20px;
     font-size:22px;
     font-weight:bold;
     color:green;
-} */
+}  
