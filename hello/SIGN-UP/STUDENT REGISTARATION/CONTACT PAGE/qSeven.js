@@ -1,6 +1,6 @@
 const sendMessageForm = document.getElementById("contact-form")
 const result = document.querySelector("p")
-const userTable = document.getElementById("userTable");
+const messageTable = document.getElementById("message-table");
 
 const inputName = document.getElementById("name")
 const inputEmail = document.getElementById("email")
@@ -20,16 +20,16 @@ sendMessageForm.addEventListener("submit", function (event) {
     } else if (textArea.value === "") {
         validateMessage.innerHTML = 'Please enter your message'
     } else {
-        const user = {
+        const message = {
             names: inputName.value,
             email: inputEmail.value,
             message: textArea.value
         }
-        let users = JSON.parse(localStorage.getItem("users")) || []
-        users.push(user)
+        let messages = JSON.parse(localStorage.getItem("messages")) || []
+        messages.push(message)
 
-        localStorage.setItem("users", JSON.stringify(users))
-        result.innerHTML = "your message successfull sent!";
+        localStorage.setItem("messages", JSON.stringify(messages))
+        result.innerHTML = "Your message successfull sent!";
         result.style.color = "green"
 
         sendMessageForm.reset();
@@ -37,29 +37,29 @@ sendMessageForm.addEventListener("submit", function (event) {
     }
 });
 
-function getUsers() {
-    const allUsers = localStorage.getItem("users");
+function getmessages() {
+    let allMessages = localStorage.getItem("messages");
 
-    if (!allUsers) {
+    if (!allMessages) {
         console.log("No user found");
         return;
     }
 
-    const users = JSON.parse(allUsers);
-    console.log(users)
+    let messages = JSON.parse(allMessages);
+    console.log(messages)
 
-    users.forEach((user, index) => {
-        userTable.innerHTML += `
+    messages.forEach((messages, index) => {
+        messageTable.innerHTML += `
       <tr>
       
       <td>${index + 1}</td>
-      <td>${user.names}</td>
-      <td>${user.email}</td>
-      <td>${user.message}</td>
+      <td>${messages.names}</td>
+      <td>${messages.email}</td>
+      <td>${messages.message}</td>
       </tr>
       
        `;
     });
 }
 
-getUsers();
+getmessages();
